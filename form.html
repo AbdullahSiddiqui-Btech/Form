@@ -1,0 +1,35 @@
+write the html program to design a form which should allow to enter your personal data(hint: make use of textarea,checkboxes. submit button)
+
+
+<html>
+<head>
+    <title>Personal Data Form</title>
+</head>
+<body>
+
+    <h2>Personal Data Form</h2>
+
+    <form action="#" method="post">
+        <!-- Name -->
+        Name: <input type="text" name="name"><br><br>
+
+        <!-- Email -->
+        Email: <input type="email" name="email"><br><br>
+
+        <!-- Address (textarea as per hint) -->
+        Address:<br>
+        <textarea name="address" rows="4" cols="30"></textarea><br><br>
+
+        <!-- Hobbies (checkboxes as per hint) -->
+        Hobbies:<br>
+        <input type="checkbox" name="hobby" value="reading"> Reading<br>
+        <input type="checkbox" name="hobby" value="music"> Music<br>
+        <input type="checkbox" name="hobby" value="sports"> Sports<br>
+        <input type="checkbox" name="hobby" value="travel"> Travel<br><br>
+
+        <!-- Submit button -->
+        <input type="submit" value="Submit">
+    </form>
+
+</body>
+</html>
